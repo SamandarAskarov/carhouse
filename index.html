@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Car Rental Tashkent</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>LUXURY RENT</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link">Bosh sahifa</a>
+                <a href="#features" class="nav-link">Xizmatlar</a>
+                <a href="#cars" class="nav-link">Avtomobillar</a>
+                <a href="#contact" class="nav-link">Aloqa</a>
+            </div>
+            <div class="nav-right">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="uz">UZ</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <a href="#contact" class="cta-btn">Buyurtma berish</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="#hero" class="nav-link">Bosh sahifa</a></li>
+                <li><a href="#features" class="nav-link">Xizmatlar</a></li>
+                <li><a href="#cars" class="nav-link">Avtomobillar</a></li>
+                <li><a href="#contact" class="nav-link">Aloqa</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Toshkentda premium avtomobil ijarasi</h1>
+            <p class="hero-subtitle">Yuqori sifatli avtomobillar bilan qulay va ishonchli xizmat</p>
+            <div class="hero-buttons">
+                <a href="#cars" class="btn primary-btn">Avtomobil tanlash</a>
+                <a href="#contact" class="btn secondary-btn">Biz bilan bog'lanish</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Nima uchun bizni tanlaysiz?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Depozitsiz variantlar</h3>
+                    <p>Ishonchli mijozlar uchun depozitsiz ijaraga olish imkoni</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 qo'llab-quvvatlash</h3>
+                    <p>Kun davomida professional yordam va qo'llab-quvvatlash</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Tez yetkazib berish</h3>
+                    <p>Avtomobilni istalgan vaqtda va joyda yetkazib beramiz</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Premium avtomobillar</h3>
+                    <p>Eng so'nggi rusumdagi yuqori sifatli avtomobillar parki</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Shaffof narxlar</h3>
+                    <p>Yashirin to'lovlar yo'q - barcha xizmatlar aniq narxlarda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cars" class="cars">
+        <div class="container">
+            <h2 class="section-title">Avtomobillar katalogi</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Barcha</button>
+                <button class="filter-btn" data-filter="standard">Standart</button>
+                <button class="filter-btn" data-filter="comfort">Komfort</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+                <button class="filter-btn" data-filter="electric">Elektr</button>
+            </div>
+            <div class="cars-grid" id="carsGrid">
+                <!-- Cars will be populated by JavaScript -->
+            </div>
+            <div class="price-notice">
+                <p class="notice-text">Narxlar Toshkent shahar va viloyati uchun amal qiladi. Boshqa hududlarda narx o'zgarishi mumkin.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2 class="cta-title">Premium xizmatni hoziroq sinab ko'ring</h2>
+            <p class="cta-subtitle">Eng yaxshi avtomobillar bilan eng yaxshi tajribani oling</p>
+            <a href="#contact" class="btn primary-btn large">Buyurtma berish</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Biz bilan bog'laning</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+998 90 123 45 67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-telegram"></i>
+                        <div>
+                            <h4>Telegram</h4>
+                            <p>@luxuryrent_uz</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+998 90 123 45 67</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Telefon raqamingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Xabar" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>LUXURY RENT</h3>
+                    <p>Toshkentda premium avtomobil ijarasi</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#features">Xizmatlar</a>
+                    <a href="#cars">Avtomobillar</a>
+                    <a href="#contact">Aloqa</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxury Rent. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
